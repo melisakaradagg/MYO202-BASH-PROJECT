@@ -63,3 +63,6 @@ gpg --batch --yes --passphrase "$PAROLA" \
 if [ -f report.log.gpg ]; then
     rm report.log
 fi
+
+
+#deneme
